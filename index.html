@@ -33,7 +33,6 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Header editorial */
     .topbar {
       position: sticky;
       top: 0;
@@ -73,15 +72,8 @@
       font-weight: 500;
       letter-spacing: 0.2px;
     }
-    .brand-title em {
-      font-style: italic;
-      font-weight: 500;
-    }
-    .nav-links {
-      display: flex;
-      gap: 28px;
-      align-items: center;
-    }
+    .brand-title em { font-style: italic; font-weight: 500; }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
     .nav-links a {
       text-decoration: none;
       color: var(--ink);
@@ -103,19 +95,11 @@
       cursor: pointer;
       transition: 0.2s ease;
     }
-    .btn-terracotta {
-      background: var(--terracotta);
-      color: #fff;
-    }
+    .btn-terracotta { background: var(--terracotta); color: #fff; }
     .btn-terracotta:hover { background: var(--terracotta-dark); }
-    .btn-ghost {
-      background: #fff;
-      color: var(--ink);
-      border-color: var(--line);
-    }
+    .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
     .btn-ghost:hover { border-color: var(--terracotta); color: var(--terracotta); }
 
-    /* Hero */
     .hero {
       max-width: 820px;
       margin: 0 auto;
@@ -143,16 +127,10 @@
       line-height: 1.08;
       margin-bottom: 22px;
     }
-    .hero p {
-      max-width: 640px;
-      margin: 0 auto 32px;
-      color: var(--muted);
-      font-size: 15.5px;
-    }
+    .hero p { max-width: 640px; margin: 0 auto 32px; color: var(--muted); font-size: 15.5px; }
     .hero p strong { color: var(--ink); font-weight: 600; }
     .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
-    /* Seções */
     .section { padding: 76px 24px; }
     .section-surface {
       background: var(--surface);
@@ -178,13 +156,7 @@
     }
     .heading p { color: var(--muted); font-size: 14.5px; }
 
-    /* Cards de serviços */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-bottom: 18px;
-    }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 18px; }
     .card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -194,16 +166,8 @@
       flex-direction: column;
       justify-content: space-between;
     }
-    .card.highlight {
-      background: var(--rose-card);
-      border-color: #e4cfc9;
-    }
-    .card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 22px;
-    }
+    .card.highlight { background: var(--rose-card); border-color: #e4cfc9; }
+    .card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
     .ico {
       width: 38px;
       height: 38px;
@@ -226,33 +190,13 @@
       padding: 4px 10px;
       border-radius: 999px;
     }
-    .title-price {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-    .title-price h3 {
-      font-family: var(--serif);
-      font-size: 24px;
-      font-weight: 600;
-    }
-    .price {
-      font-family: var(--serif);
-      font-size: 22px;
-      font-weight: 600;
-      color: var(--terracotta);
-      white-space: nowrap;
-    }
+    .title-price { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+    .title-price h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; }
+    .price { font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--terracotta); white-space: nowrap; }
     .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 24px; }
     .card .btn { width: 100%; border-radius: 999px; }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .strip-card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -270,24 +214,12 @@
     .strip-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
     .strip-right .btn { padding: 8px 18px; font-size: 13px; }
 
-    /* Como Funciona */
-    .grid-4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-    .care-card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 28px 20px;
-      text-align: center;
-    }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .care-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px 20px; text-align: center; }
     .care-card .ico { margin: 0 auto 16px; }
     .care-card h3 { font-family: var(--serif); font-size: 22px; font-weight: 600; margin-bottom: 8px; }
     .care-card p { font-size: 13px; color: var(--muted); }
 
-    /* Formulário */
     .booking-card {
       max-width: 600px;
       margin: 0 auto;
@@ -346,12 +278,7 @@
     .total-bar strong { font-family: var(--serif); font-size: 28px; color: var(--terracotta); }
     .submit-btn { width: 100%; border-radius: 10px; padding: 14px; font-size: 15px; }
 
-    /* Footer */
-    footer {
-      background: var(--surface);
-      border-top: 1px solid var(--line);
-      padding: 48px 24px 26px;
-    }
+    footer { background: var(--surface); border-top: 1px solid var(--line); padding: 48px 24px 26px; }
     .footer-cols {
       max-width: 1080px;
       margin: 0 auto;
@@ -564,7 +491,7 @@
 
           <div class="field">
             <label for="telefone">WhatsApp / Telefone</label>
-            <input type="tel" id="telefone" name="telefone" placeholder="(65) 99999-9999" />
+            <input type="tel" id="telefone" name="telefone" placeholder="(65) 9 9999-9999" maxlength="16" inputmode="numeric" />
           </div>
 
           <div class="field">
@@ -654,6 +581,22 @@
     const campoEnderecoEl = document.getElementById("campo-endereco");
     const enderecoEl = document.getElementById("endereco");
     const totalEl = document.getElementById("valor-total");
+    const telefoneEl = document.getElementById("telefone");
+
+    function formatarTelefone(valor) {
+      const digitos = valor.replace(/\D/g, "").slice(0, 11);
+      if (digitos.length === 0) return "";
+      if (digitos.length <= 2) return `(${digitos}`;
+      if (digitos.length <= 3) return `(${digitos.slice(0, 2)}) ${digitos.slice(2)}`;
+      if (digitos.length <= 7) {
+        return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 3)} ${digitos.slice(3)}`;
+      }
+      return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 3)} ${digitos.slice(3, 7)}-${digitos.slice(7)}`;
+    }
+
+    telefoneEl.addEventListener("input", function () {
+      telefoneEl.value = formatarTelefone(telefoneEl.value);
+    });
 
     function recalcular() {
       const preco = parseFloat(servicoEl.options[servicoEl.selectedIndex]?.dataset?.preco || "0");
@@ -688,10 +631,10 @@
     servicoEl.addEventListener("change", recalcular);
     domicilioEl.addEventListener("change", recalcular);
 
-    document.getElementById("form-agendamento").addEventListener("submit", async function (e) {
+    document.getElementById("form-agendamento").addEventListener("submit", function (e) {
       e.preventDefault();
       const nome = document.getElementById("nome").value.trim();
-      const telefone = document.getElementById("telefone").value.trim();
+      const telefone = telefoneEl.value.trim();
       const [servico] = servicoEl.value.split("|");
       const dataRaw = document.getElementById("data").value;
       const horario = document.getElementById("horario").value;
@@ -705,7 +648,6 @@
       const extraDomicilio = domicilioEl.checked ? " (com atendimento a domicílio)" : "";
       const total = totalEl.textContent;
 
-      // Envia para o Google Sheets
       if (SCRIPT_URL && SCRIPT_URL !== "COLE_SUA_URL_AQUI") {
         try {
           fetch(SCRIPT_URL, {
@@ -729,10 +671,10 @@
         }
       }
 
-      // Monta mensagem e abre o WhatsApp sem depender do fetch terminar (evita bloqueio de pop-up no celular)
       const msg =
         `Olá! Gostaria de agendar na Victtoria Unhas:\n` +
         `Nome: ${nome}\n` +
+        (telefone ? `Telefone: ${telefone}\n` : "") +
         `Serviço: ${servico}${extraDomicilio}\n` +
         (endereco ? `Endereço: ${endereco}\n` : "") +
         `Data: ${dataFmt}\n` +
@@ -741,7 +683,6 @@
 
       const waUrl = `https://wa.me/5565993048087?text=${encodeURIComponent(msg)}`;
 
-      // Mostra link de apoio visível caso o Safari segure o redirecionamento
       let backupBox = document.getElementById("wa-backup-box");
       if (!backupBox) {
         backupBox = document.createElement("div");
@@ -754,7 +695,6 @@
         <a href="${waUrl}" rel="noopener noreferrer" class="btn btn-terracotta" style="width:100%;border-radius:10px;">Abrir no WhatsApp</a>
       `;
 
-      // No Safari do iPhone, redirecionar direto na mesma aba é o mais confiável
       window.location.href = waUrl;
     });
   </script>
